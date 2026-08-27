@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://glamourhub.com/sitemap.xml
